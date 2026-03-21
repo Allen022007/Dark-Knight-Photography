@@ -71,7 +71,7 @@ const AboutSection = () => {
       }}
     >
       <div className="container">
-        <div style={{
+        <div className="about-grid" style={{
           display: 'grid',
           gridTemplateColumns: '1fr 1fr',
           gap: 'clamp(40px, 6vw, 100px)',
@@ -128,6 +128,7 @@ const AboutSection = () => {
             {/* Stats */}
             <div
               ref={statsRef}
+              className="about-stats-row"
               style={{
                 display: 'flex',
                 gap: 48,
@@ -167,6 +168,7 @@ const AboutSection = () => {
           {/* Right: Image */}
           <div ref={imageRef} style={{ display: 'flex', justifyContent: 'flex-end' }}>
             <div
+              className="about-image-wrap"
               style={{
                 position: 'relative',
                 width: '100%',
@@ -184,7 +186,7 @@ const AboutSection = () => {
               }}
             >
               <Image
-                src="/images/BBP08857.JPG.jpeg"
+                src="/images/BBP08833.JPG.jpeg"
                 alt="DarkNight Photography Studio Work"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"

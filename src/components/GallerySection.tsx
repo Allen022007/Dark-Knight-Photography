@@ -124,6 +124,7 @@ const GallerySection = () => {
         }}
       >
         <div
+          className="gallery-row-1-track"
           style={{
             display: 'flex',
             gap: GAP,
@@ -195,6 +196,7 @@ const GallerySection = () => {
         }}
       >
         <div
+          className="gallery-row-2-track"
           style={{
             display: 'flex',
             gap: GAP,

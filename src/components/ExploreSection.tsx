@@ -94,6 +94,7 @@ const ServicesSection = () => {
         {/* Header row */}
         <div
           ref={headerRef}
+          className="services-header"
           style={{
             display: 'grid',
             gridTemplateColumns: '200px 1fr',
@@ -163,7 +164,9 @@ const ServicesSection = () => {
                 }}
               />
 
-              <div style={{
+              <div
+              className="services-row-grid"
+              style={{
                 display: 'grid',
                 gridTemplateColumns: '80px 1fr auto',
                 alignItems: 'center',

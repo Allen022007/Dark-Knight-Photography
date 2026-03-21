@@ -138,3 +138,117 @@ img, video { display: block; max-width: 100%; }
   0%, 100% { opacity: 0.22; }
   50%       { opacity: 0.32; }
 }
+
+/* ===================================================
+   MOBILE RESPONSIVE — max-width: 768px
+   =================================================== */
+
+@media (max-width: 768px) {
+
+  :root {
+    --bar-h: 56px;        /* fixed px on mobile so it's not too tall */
+    --gutter: 20px;
+  }
+
+  /* Hide desktop nav links on mobile */
+  .hero-nav-links { display: none !important; }
+
+  /* Hero logo slightly smaller */
+  .hero-logo-text { font-size: 8px !important; }
+
+  /* Hero bottom bar — hide scene info, show only timecode */
+  .hero-bottom-studio { display: none !important; }
+
+  /* Hero vertical rules — hide on mobile (no room) */
+  .hero-left-rule,
+  .hero-right-rule,
+  .hero-stat { display: none !important; }
+
+  /* Hero CTAs — stack vertically and full width */
+  .hero-cta-row {
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 12px !important;
+  }
+  .hero-cta-row a {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  /* Storytelling — single column */
+  .storytelling-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+  .storytelling-label {
+    position: static !important;
+    margin-bottom: 8px !important;
+  }
+
+  /* Services / Explore — single column header */
+  .services-header {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+  .services-row-grid {
+    grid-template-columns: 48px 1fr auto !important;
+    gap: 16px !important;
+    padding-left: 12px !important;
+  }
+
+  /* About — stack image below text */
+  .about-grid {
+    grid-template-columns: 1fr !important;
+    gap: 48px !important;
+  }
+  .about-image-wrap {
+    max-width: 100% !important;
+    aspect-ratio: 4/3 !important;
+  }
+  .about-stats-row {
+    gap: 28px !important;
+  }
+
+  /* Contact — single column */
+  .contact-two-col {
+    grid-template-columns: 1fr !important;
+    gap: 48px !important;
+  }
+  .contact-info-col {
+    position: static !important;
+  }
+  .contact-form-row {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  /* Footer — stack vertically */
+  .footer-inner {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+  }
+
+  /* Gallery cards — slightly smaller */
+  .gallery-row-1-track > div,
+  .gallery-row-2-track > div {
+    width: 240px !important;
+    height: 320px !important;
+  }
+}
+
+/* ===================================================
+   SMALL MOBILE — max-width: 480px
+   =================================================== */
+
+@media (max-width: 480px) {
+  .hero-eyebrow-lines { display: none !important; }
+
+  .gallery-row-1-track > div,
+  .gallery-row-2-track > div {
+    width: 180px !important;
+    height: 240px !important;
+  }
+}
+

@@ -84,11 +84,12 @@ const StorytellingSection = () => {
         background: 'var(--border)',
       }} />
 
-      <div className="container" style={{ display: 'grid', gridTemplateColumns: '200px 1fr', gap: 80, alignItems: 'start' }}>
+      <div className="container storytelling-grid" style={{ display: 'grid', gridTemplateColumns: '200px 1fr', gap: 80, alignItems: 'start' }}>
 
         {/* Left: Sticky label */}
         <div
           ref={labelRef}
+          className="storytelling-label"
           style={{
             position: 'sticky',
             top: 160,

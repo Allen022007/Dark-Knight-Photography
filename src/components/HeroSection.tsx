@@ -216,7 +216,7 @@ const HeroSection = () => {
           </a>
 
           {/* Nav Links */}
-          <nav style={{ display: 'flex', gap: 36, alignItems: 'center' }}>
+          <nav className="hero-nav-links" style={{ display: 'flex', gap: 36, alignItems: 'center' }}>
             {NAV_LINKS.map((item, i) => (
               <a
                 key={item.label}
@@ -504,7 +504,7 @@ const HeroSection = () => {
           </div>
 
           {/* CTAs */}
-          <div ref={ctaRef} style={{
+          <div ref={ctaRef} className="hero-cta-row" style={{
             display: 'flex', gap: 16, opacity: 0,
           }}>
             <a href="#portfolio" style={{

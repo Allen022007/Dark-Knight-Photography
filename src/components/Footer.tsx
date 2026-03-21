@@ -15,7 +15,7 @@ const Footer = () => {
       }}
     >
       <div
-        className="container"
+        className="container footer-inner"
         style={{
           display: 'flex',
           justifyContent: 'space-between',
